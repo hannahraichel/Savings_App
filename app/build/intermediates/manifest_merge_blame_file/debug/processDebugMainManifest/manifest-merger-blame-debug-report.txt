@@ -1,0 +1,172 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.savingstracker.app"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <permission
+11-->[androidx.core:core:1.12.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\e98123b942e90e0bd1cc4c33773bf1b2\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+12        android:name="com.savingstracker.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+12-->[androidx.core:core:1.12.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\e98123b942e90e0bd1cc4c33773bf1b2\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+13        android:protectionLevel="signature" />
+13-->[androidx.core:core:1.12.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\e98123b942e90e0bd1cc4c33773bf1b2\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+14
+15    <uses-permission android:name="com.savingstracker.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+15-->[androidx.core:core:1.12.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\e98123b942e90e0bd1cc4c33773bf1b2\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+15-->[androidx.core:core:1.12.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\e98123b942e90e0bd1cc4c33773bf1b2\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+16
+17    <application
+17-->D:\savingsapp\app\src\main\AndroidManifest.xml:5:5-45:19
+18        android:allowBackup="true"
+18-->D:\savingsapp\app\src\main\AndroidManifest.xml:6:9-35
+19        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+19-->[androidx.core:core:1.12.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\e98123b942e90e0bd1cc4c33773bf1b2\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+20        android:dataExtractionRules="@xml/data_extraction_rules"
+20-->D:\savingsapp\app\src\main\AndroidManifest.xml:7:9-65
+21        android:debuggable="true"
+22        android:extractNativeLibs="false"
+23        android:fullBackupContent="@xml/backup_rules"
+23-->D:\savingsapp\app\src\main\AndroidManifest.xml:8:9-54
+24        android:icon="@mipmap/ic_launcher"
+24-->D:\savingsapp\app\src\main\AndroidManifest.xml:9:9-43
+25        android:label="@string/app_name"
+25-->D:\savingsapp\app\src\main\AndroidManifest.xml:10:9-41
+26        android:roundIcon="@mipmap/ic_launcher_round"
+26-->D:\savingsapp\app\src\main\AndroidManifest.xml:11:9-54
+27        android:supportsRtl="true"
+27-->D:\savingsapp\app\src\main\AndroidManifest.xml:12:9-35
+28        android:theme="@style/Theme.SavingsTracker" >
+28-->D:\savingsapp\app\src\main\AndroidManifest.xml:13:9-52
+29        <activity
+29-->D:\savingsapp\app\src\main\AndroidManifest.xml:16:9-24:20
+30            android:name="com.savingstracker.app.ui.home.MainActivity"
+30-->D:\savingsapp\app\src\main\AndroidManifest.xml:17:13-49
+31            android:exported="true"
+31-->D:\savingsapp\app\src\main\AndroidManifest.xml:18:13-36
+32            android:theme="@style/Theme.SavingsTracker" >
+32-->D:\savingsapp\app\src\main\AndroidManifest.xml:19:13-56
+33            <intent-filter>
+33-->D:\savingsapp\app\src\main\AndroidManifest.xml:20:13-23:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->D:\savingsapp\app\src\main\AndroidManifest.xml:21:17-69
+34-->D:\savingsapp\app\src\main\AndroidManifest.xml:21:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->D:\savingsapp\app\src\main\AndroidManifest.xml:22:17-77
+36-->D:\savingsapp\app\src\main\AndroidManifest.xml:22:27-74
+37            </intent-filter>
+38        </activity>
+39        <activity
+39-->D:\savingsapp\app\src\main\AndroidManifest.xml:26:9-29:66
+40            android:name="com.savingstracker.app.ui.transaction.AddTransactionActivity"
+40-->D:\savingsapp\app\src\main\AndroidManifest.xml:27:13-66
+41            android:exported="false"
+41-->D:\savingsapp\app\src\main\AndroidManifest.xml:28:13-37
+42            android:parentActivityName="com.savingstracker.app.ui.home.MainActivity" />
+42-->D:\savingsapp\app\src\main\AndroidManifest.xml:29:13-63
+43        <activity
+43-->D:\savingsapp\app\src\main\AndroidManifest.xml:31:9-34:66
+44            android:name="com.savingstracker.app.ui.history.TransactionHistoryActivity"
+44-->D:\savingsapp\app\src\main\AndroidManifest.xml:32:13-66
+45            android:exported="false"
+45-->D:\savingsapp\app\src\main\AndroidManifest.xml:33:13-37
+46            android:parentActivityName="com.savingstracker.app.ui.home.MainActivity" />
+46-->D:\savingsapp\app\src\main\AndroidManifest.xml:34:13-63
+47        <activity
+47-->D:\savingsapp\app\src\main\AndroidManifest.xml:36:9-39:66
+48            android:name="com.savingstracker.app.ui.category.CategoryManagementActivity"
+48-->D:\savingsapp\app\src\main\AndroidManifest.xml:37:13-67
+49            android:exported="false"
+49-->D:\savingsapp\app\src\main\AndroidManifest.xml:38:13-37
+50            android:parentActivityName="com.savingstracker.app.ui.home.MainActivity" />
+50-->D:\savingsapp\app\src\main\AndroidManifest.xml:39:13-63
+51        <activity
+51-->D:\savingsapp\app\src\main\AndroidManifest.xml:41:9-44:83
+52            android:name="com.savingstracker.app.ui.transaction.EditTransactionActivity"
+52-->D:\savingsapp\app\src\main\AndroidManifest.xml:42:13-67
+53            android:exported="false"
+53-->D:\savingsapp\app\src\main\AndroidManifest.xml:43:13-37
+54            android:parentActivityName="com.savingstracker.app.ui.history.TransactionHistoryActivity" />
+54-->D:\savingsapp\app\src\main\AndroidManifest.xml:44:13-80
+55
+56        <provider
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+57            android:name="androidx.startup.InitializationProvider"
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+58            android:authorities="com.savingstracker.app.androidx-startup"
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+59            android:exported="false" >
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+60            <meta-data
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+62                android:value="androidx.startup" />
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\102c3a48a574295c65c239713ab1bdb0\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\22fe67165e6403607aae81db3b9a83db\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+64-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\22fe67165e6403607aae81db3b9a83db\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:30:17-78
+65                android:value="androidx.startup" />
+65-->[androidx.lifecycle:lifecycle-process:2.7.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\22fe67165e6403607aae81db3b9a83db\transformed\lifecycle-process-2.7.0\AndroidManifest.xml:31:17-49
+66            <meta-data
+66-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+67                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+67-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+68                android:value="androidx.startup" />
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+69        </provider>
+70
+71        <service
+71-->[androidx.room:room-runtime:2.6.1] C:\Users\Hannah\.gradle\caches\8.10\transforms\0c145ef4a7461cf918abc418bcb7da87\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+72            android:name="androidx.room.MultiInstanceInvalidationService"
+72-->[androidx.room:room-runtime:2.6.1] C:\Users\Hannah\.gradle\caches\8.10\transforms\0c145ef4a7461cf918abc418bcb7da87\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+73            android:directBootAware="true"
+73-->[androidx.room:room-runtime:2.6.1] C:\Users\Hannah\.gradle\caches\8.10\transforms\0c145ef4a7461cf918abc418bcb7da87\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+74            android:exported="false" />
+74-->[androidx.room:room-runtime:2.6.1] C:\Users\Hannah\.gradle\caches\8.10\transforms\0c145ef4a7461cf918abc418bcb7da87\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+75
+76        <receiver
+76-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+77            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+78            android:directBootAware="false"
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+79            android:enabled="true"
+79-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+80            android:exported="true"
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+81            android:permission="android.permission.DUMP" >
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+82            <intent-filter>
+82-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+83                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+84            </intent-filter>
+85            <intent-filter>
+85-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+86                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+86-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+87            </intent-filter>
+88            <intent-filter>
+88-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+89                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+89-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+90            </intent-filter>
+91            <intent-filter>
+91-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+92                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+92-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Hannah\.gradle\caches\8.10\transforms\64086b89a58ede4a7a0f6f9c2cabd49b\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+93            </intent-filter>
+94        </receiver>
+95    </application>
+96
+97</manifest>

@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\activity_add_transaction.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_add_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\activity_transaction_history.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_transaction_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\item_transaction.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\item_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\dialog_create_category.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\dialog_create_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\item_category.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "com.savingstracker.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.savingstracker.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\activity_edit_transaction.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_edit_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\activity_category_management.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_category_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-mergeDebugResources-41:\\layout\\item_category_management.xml",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\item_category_management.xml"
+    }
+]

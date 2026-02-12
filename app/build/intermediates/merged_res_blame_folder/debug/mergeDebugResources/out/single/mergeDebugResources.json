@@ -1,0 +1,106 @@
+[
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_ic_empty_transactions.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\ic_empty_transactions.xml"
+    },
+    {
+        "merged": "com.savingstracker.app-debug-42:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.savingstracker.app-main-44:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_transaction_type_badge_add.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\transaction_type_badge_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_activity_category_management.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_category_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_activity_edit_transaction.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_edit_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_icon_background_gradient.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\icon_background_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_ic_currency_rupee.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\ic_currency_rupee.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_dialog_create_category.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\dialog_create_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_item_category_management.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\item_category_management.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\xml_data_extraction_rules.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\xml\\data_extraction_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_activity_add_transaction.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_add_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_category_indicator.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\category_indicator.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_transaction_type_badge.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\transaction_type_badge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_ic_empty_categories.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\ic_empty_categories.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_item_transaction.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\item_transaction.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_amount_input_background.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\amount_input_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_activity_transaction_history.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_transaction_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\layout_item_category.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\layout\\item_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\xml_backup_rules.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\xml\\backup_rules.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_transaction_type_badge_withdraw.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\transaction_type_badge_withdraw.xml"
+    },
+    {
+        "merged": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-debug-42:\\drawable_spinner_background.xml.flat",
+        "source": "C:\\Users\\Hannah\\.gradle\\daemon\\8.10\\com.savingstracker.app-main-44:\\drawable\\spinner_background.xml"
+    }
+]

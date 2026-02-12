@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary colors - Calm Blue (Material Design 3) -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_variant">#1565C0</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#64B5F6</color>
+    
+    <!-- Accent colors -->
+    <color name="accent">#4CAF50</color>
+    <color name="accent_light">#81C784</color>
+    
+    <!-- Transaction colors -->
+    <color name="add_color">#4CAF50</color>
+    <color name="add_color_light">#C8E6C9</color>
+    <color name="withdraw_color">#F44336</color>
+    <color name="withdraw_color_light">#FFCDD2</color>
+    
+    <!-- Text colors -->
+    <color name="text_primary">#212121</color>
+    <color name="text_primary_dark">#000000</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    
+    <!-- Background colors -->
+    <color name="background">#F5F7FA</color>
+    <color name="background_secondary">#F9FAFB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    
+    <!-- Divider and border colors -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border">#E5E5E5</color>
+    
+    <!-- Overlay colors -->
+    <color name="overlay_light">#20000000</color>
+    <color name="overlay_dark">#80000000</color>
+    
+    <!-- Status colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Icon colors -->
+    <color name="icon_background_dark_green">#2E7D32</color>
+    <color name="icon_foreground_purple_grapes">#BA68C8</color>
+    <color name="icon_grape_outline">#6A1B9A</color>
+    <color name="icon_grape_highlight">#FFFFFF</color>
+    <color name="icon_leaf_green">#66BB6A</color>
+    <color name="icon_leaf_outline">#2E7D32</color>
+    <color name="icon_leaf_vein">#4CAF50</color>
+    <color name="icon_stem_green">#66BB6A</color>
+    <color name="icon_stem_outline">#2E7D32</color>
+    <color name="icon_gradient_purple_light">#BA68C8</color>
+    <color name="icon_gradient_purple_dark">#9C27B0</color>
+</resources>
